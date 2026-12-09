@@ -7,7 +7,7 @@
 | 项目 | 内容 |
 |---|---|
 | 仓库路径 | `D:\DHY\YUYICFMIMO` |
-| 远程仓库 | 未配置 |
+| 远程仓库 | `https://github.com/NINGCHANGSHENG5/YUYICFMIMO`（公开） |
 | 默认分支 | `main` |
 | 已跟踪文件 | 52 个 |
 | 仓库体积 | 约 12.46 MB |
@@ -99,9 +99,19 @@
 
 ---
 
+## 推送记录
+
+| 字段 | 内容 |
+|---|---|
+| 首次推送时间 | 2026-12-09 17:09 +0800 |
+| 远程地址 | `https://github.com/NINGCHANGSHENG5/YUYICFMIMO.git` |
+| 推送分支 | `main → origin/main`（已建立跟踪关系） |
+| 推送内容 | 2 个提交，52 个文件，约 12.46 MB |
+| 结果 | 成功，远程 HEAD 与本地一致（`3795a611eb7cf0e589915344bfc9a58ef006c577`） |
+
 ## 后续建议
 
-1. **远程备份**：当前仅本地仓库，建议在 GitHub 或 Gitee 建私有仓库后执行 `git remote add origin <地址>` 并推送，避免硬盘故障丢失。
+1. **远程备份**：已完成，仓库已推送至 GitHub 公开仓库。日常改动走 `git add -A` → `git commit` → `git push` 即可。当前机器访问 `github.com` 需要本地代理（`127.0.0.1:7890`）处于运行状态，否则推送会因网络不通失败。
 2. **大文件**：`results/` 下 12MB 的结果数据（`.jsonl` 逐场景记录、`.pt` 权重）已一并提交。若后续推送远程且结果文件持续增长，建议改用 Git LFS 管理 `.pt` 与超过 5MB 的 `.jsonl`。
 3. **忽略规则**：`.gitignore` 已排除 `__pycache__/`、`*.pyc`、`.venv/` 等，如需新增规则直接编辑该文件。
 4. **提交身份**：当前使用全局配置 `NINGCHANGSHENG5 <ningchangsheng5@gmail.com>`。若需更换，可在仓库内执行 `git config user.name "..."` 与 `git config user.email "..."`，已产生的历史提交可用 `git commit --amend --author="姓名 <邮箱>"` 修改。
