@@ -1,0 +1,199 @@
+{
+  "training_seeds": [
+    11,
+    22,
+    33
+  ],
+  "scenario_count": 500,
+  "common_fully_covered_scenarios": 1,
+  "methods": {
+    "uniform": {
+      "mean_across_training_runs": {
+        "mean_total_s_se_lower_bound": 0.015886759556623577,
+        "pass_rate_lower_bound": 0.062,
+        "pass_rate_upper_bound": 0.062,
+        "below_table_fraction": 0.0,
+        "above_table_fraction": 0.0,
+        "decision_time_median_ms": 0.005033335279828559,
+        "mean_total_s_se_shared": 0.10358013882048138,
+        "user_pass_rate_shared": 0.4000000000000001
+      },
+      "per_run": [
+        {
+          "training_seed": 11,
+          "mean_total_s_se_lower_bound": 0.015886759556623577,
+          "pass_rate_lower_bound": 0.062,
+          "pass_rate_upper_bound": 0.062,
+          "below_table_fraction": 0.0,
+          "above_table_fraction": 0.0,
+          "decision_time_median_ms": 0.004999994416721165,
+          "mean_total_s_se_shared": 0.10358013882048138,
+          "user_pass_rate_shared": 0.4
+        },
+        {
+          "training_seed": 22,
+          "mean_total_s_se_lower_bound": 0.015886759556623577,
+          "pass_rate_lower_bound": 0.062,
+          "pass_rate_upper_bound": 0.062,
+          "below_table_fraction": 0.0,
+          "above_table_fraction": 0.0,
+          "decision_time_median_ms": 0.004900000931229442,
+          "mean_total_s_se_shared": 0.10358013882048138,
+          "user_pass_rate_shared": 0.4
+        },
+        {
+          "training_seed": 33,
+          "mean_total_s_se_lower_bound": 0.015886759556623577,
+          "pass_rate_lower_bound": 0.062,
+          "pass_rate_upper_bound": 0.062,
+          "below_table_fraction": 0.0,
+          "above_table_fraction": 0.0,
+          "decision_time_median_ms": 0.0052000104915350676,
+          "mean_total_s_se_shared": 0.10358013882048138,
+          "user_pass_rate_shared": 0.4
+        }
+      ]
+    },
+    "gain_proportional": {
+      "mean_across_training_runs": {
+        "mean_total_s_se_lower_bound": 0.3027635513694704,
+        "pass_rate_lower_bound": 0.7268,
+        "pass_rate_upper_bound": 0.7348,
+        "below_table_fraction": 0.008,
+        "above_table_fraction": 0.0,
+        "decision_time_median_ms": 0.004566667485050857,
+        "mean_total_s_se_shared": 0.30903299115335403,
+        "user_pass_rate_shared": 0.6
+      },
+      "per_run": [
+        {
+          "training_seed": 11,
+          "mean_total_s_se_lower_bound": 0.3027635513694704,
+          "pass_rate_lower_bound": 0.7268,
+          "pass_rate_upper_bound": 0.7348,
+          "below_table_fraction": 0.008,
+          "above_table_fraction": 0.0,
+          "decision_time_median_ms": 0.00449999060947448,
+          "mean_total_s_se_shared": 0.30903299115335403,
+          "user_pass_rate_shared": 0.6
+        },
+        {
+          "training_seed": 22,
+          "mean_total_s_se_lower_bound": 0.3027635513694704,
+          "pass_rate_lower_bound": 0.7268,
+          "pass_rate_upper_bound": 0.7348,
+          "below_table_fraction": 0.008,
+          "above_table_fraction": 0.0,
+          "decision_time_median_ms": 0.0045000051613897085,
+          "mean_total_s_se_shared": 0.30903299115335403,
+          "user_pass_rate_shared": 0.6
+        },
+        {
+          "training_seed": 33,
+          "mean_total_s_se_lower_bound": 0.3027635513694704,
+          "pass_rate_lower_bound": 0.7268,
+          "pass_rate_upper_bound": 0.7348,
+          "below_table_fraction": 0.008,
+          "above_table_fraction": 0.0,
+          "decision_time_median_ms": 0.0047000066842883825,
+          "mean_total_s_se_shared": 0.30903299115335403,
+          "user_pass_rate_shared": 0.6
+        }
+      ]
+    },
+    "semantic_greedy": {
+      "mean_across_training_runs": {
+        "mean_total_s_se_lower_bound": 0.334855982698762,
+        "pass_rate_lower_bound": 0.7696,
+        "pass_rate_upper_bound": 0.7776,
+        "below_table_fraction": 0.008,
+        "above_table_fraction": 0.0,
+        "decision_time_median_ms": 7.574566669063643,
+        "mean_total_s_se_shared": 0.3799285230746427,
+        "user_pass_rate_shared": 0.8000000000000002
+      },
+      "per_run": [
+        {
+          "training_seed": 11,
+          "mean_total_s_se_lower_bound": 0.334855982698762,
+          "pass_rate_lower_bound": 0.7696,
+          "pass_rate_upper_bound": 0.7776,
+          "below_table_fraction": 0.008,
+          "above_table_fraction": 0.0,
+          "decision_time_median_ms": 7.571400004962925,
+          "mean_total_s_se_shared": 0.3799285230746427,
+          "user_pass_rate_shared": 0.8
+        },
+        {
+          "training_seed": 22,
+          "mean_total_s_se_lower_bound": 0.334855982698762,
+          "pass_rate_lower_bound": 0.7696,
+          "pass_rate_upper_bound": 0.7776,
+          "below_table_fraction": 0.008,
+          "above_table_fraction": 0.0,
+          "decision_time_median_ms": 7.569000001240056,
+          "mean_total_s_se_shared": 0.3799285230746427,
+          "user_pass_rate_shared": 0.8
+        },
+        {
+          "training_seed": 33,
+          "mean_total_s_se_lower_bound": 0.334855982698762,
+          "pass_rate_lower_bound": 0.7696,
+          "pass_rate_upper_bound": 0.7776,
+          "below_table_fraction": 0.008,
+          "above_table_fraction": 0.0,
+          "decision_time_median_ms": 7.583300000987947,
+          "mean_total_s_se_shared": 0.3799285230746427,
+          "user_pass_rate_shared": 0.8
+        }
+      ]
+    },
+    "semantic_td3": {
+      "mean_across_training_runs": {
+        "mean_total_s_se_lower_bound": 0.048161053688440154,
+        "pass_rate_lower_bound": 0.12066666666666666,
+        "pass_rate_upper_bound": 0.5170666666666667,
+        "below_table_fraction": 0.39640000000000003,
+        "above_table_fraction": 0.0,
+        "decision_time_median_ms": 0.587016669063208,
+        "mean_total_s_se_shared": 0.02177585877809357,
+        "user_pass_rate_shared": 0.06666666666666667
+      },
+      "per_run": [
+        {
+          "training_seed": 11,
+          "mean_total_s_se_lower_bound": 0.03387431067322373,
+          "pass_rate_lower_bound": 0.102,
+          "pass_rate_upper_bound": 0.4304,
+          "below_table_fraction": 0.3284,
+          "above_table_fraction": 0.0,
+          "decision_time_median_ms": 0.5691500045941211,
+          "mean_total_s_se_shared": 0.0,
+          "user_pass_rate_shared": 0.0
+        },
+        {
+          "training_seed": 22,
+          "mean_total_s_se_lower_bound": 0.08215480444920212,
+          "pass_rate_lower_bound": 0.1712,
+          "pass_rate_upper_bound": 0.6676,
+          "below_table_fraction": 0.4964,
+          "above_table_fraction": 0.0,
+          "decision_time_median_ms": 0.5696500011254102,
+          "mean_total_s_se_shared": 0.06532757633428071,
+          "user_pass_rate_shared": 0.2
+        },
+        {
+          "training_seed": 33,
+          "mean_total_s_se_lower_bound": 0.028454045942894624,
+          "pass_rate_lower_bound": 0.0888,
+          "pass_rate_upper_bound": 0.4532,
+          "below_table_fraction": 0.3644,
+          "above_table_fraction": 0.0,
+          "decision_time_median_ms": 0.6222500014700927,
+          "mean_total_s_se_shared": 0.0,
+          "user_pass_rate_shared": 0.0
+        }
+      ]
+    }
+  }
+}

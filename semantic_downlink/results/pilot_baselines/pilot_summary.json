@@ -1,0 +1,107 @@
+{
+  "scenario_seed_start": 3001,
+  "scenario_seed_end": 3200,
+  "min_similarity": 0.9,
+  "pilot_power_w": 0.2,
+  "pilot_and_duplex_overhead_included": false,
+  "semantic_link_model": "AWGN lookup with statistical downlink SINR; no extrapolation",
+  "data1_check": {
+    "uniform": 0,
+    "gain_proportional": 4
+  },
+  "sweep": [
+    {
+      "ap_power_w": 0.05,
+      "scenario_count": 200,
+      "fully_covered_paired_scenarios": 191,
+      "methods": {
+        "uniform": {
+          "unknown_users": 3,
+          "total_users": 1000,
+          "pass_rate_bounds_all_users": [
+            0.015,
+            0.018
+          ],
+          "mean_total_bit_se_all_scenarios": 3.1495496687747186,
+          "mean_total_semantic_se_paired": 0.0037206905736544772,
+          "pass_rate_paired": 0.014659685863874346,
+          "all_users_pass_rate_paired": 0.0
+        },
+        "gain_proportional": {
+          "unknown_users": 9,
+          "total_users": 1000,
+          "pass_rate_bounds_all_users": [
+            0.614,
+            0.623
+          ],
+          "mean_total_bit_se_all_scenarios": 5.781889180524915,
+          "mean_total_semantic_se_paired": 0.24919664061737895,
+          "pass_rate_paired": 0.6198952879581152,
+          "all_users_pass_rate_paired": 0.03664921465968586
+        }
+      }
+    },
+    {
+      "ap_power_w": 0.2,
+      "scenario_count": 200,
+      "fully_covered_paired_scenarios": 197,
+      "methods": {
+        "uniform": {
+          "unknown_users": 0,
+          "total_users": 1000,
+          "pass_rate_bounds_all_users": [
+            0.056,
+            0.056
+          ],
+          "mean_total_bit_se_all_scenarios": 3.654440462928353,
+          "mean_total_semantic_se_paired": 0.014092007734844685,
+          "pass_rate_paired": 0.05583756345177665,
+          "all_users_pass_rate_paired": 0.0
+        },
+        "gain_proportional": {
+          "unknown_users": 3,
+          "total_users": 1000,
+          "pass_rate_bounds_all_users": [
+            0.717,
+            0.72
+          ],
+          "mean_total_bit_se_all_scenarios": 6.392722920887548,
+          "mean_total_semantic_se_paired": 0.3006366006863691,
+          "pass_rate_paired": 0.7187817258883249,
+          "all_users_pass_rate_paired": 0.12690355329949238
+        }
+      }
+    },
+    {
+      "ap_power_w": 0.8,
+      "scenario_count": 200,
+      "fully_covered_paired_scenarios": 198,
+      "methods": {
+        "uniform": {
+          "unknown_users": 0,
+          "total_users": 1000,
+          "pass_rate_bounds_all_users": [
+            0.093,
+            0.093
+          ],
+          "mean_total_bit_se_all_scenarios": 3.8482380536650806,
+          "mean_total_semantic_se_paired": 0.02399180497631174,
+          "pass_rate_paired": 0.09292929292929293,
+          "all_users_pass_rate_paired": 0.0
+        },
+        "gain_proportional": {
+          "unknown_users": 2,
+          "total_users": 1000,
+          "pass_rate_bounds_all_users": [
+            0.749,
+            0.751
+          ],
+          "mean_total_bit_se_all_scenarios": 6.611853901497338,
+          "mean_total_semantic_se_paired": 0.31850315841765575,
+          "pass_rate_paired": 0.7505050505050505,
+          "all_users_pass_rate_paired": 0.1717171717171717
+        }
+      }
+    }
+  ]
+}

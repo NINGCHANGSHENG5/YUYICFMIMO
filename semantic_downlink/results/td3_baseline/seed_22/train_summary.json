@@ -1,0 +1,100 @@
+{
+  "configuration": {
+    "seed": 22,
+    "steps": 24000,
+    "warmup": 1500,
+    "batch_size": 128,
+    "episode_steps": 3,
+    "hidden_size": 128,
+    "threads": 1,
+    "eval_every": 4000,
+    "train_scenarios": 2000,
+    "validation_scenarios": 200,
+    "test_scenarios": 500
+  },
+  "model": {
+    "state_size": 231,
+    "action_size": 75,
+    "action_limit": 5.0
+  },
+  "split_seed_starts": {
+    "train": 10001,
+    "validation": 20001,
+    "test": 30001
+  },
+  "min_similarity": 0.9,
+  "ap_power_w": 0.2,
+  "training_seconds": 112.7806574999995,
+  "best_validation_step": 24000,
+  "best_validation": {
+    "mean_total_s_se_lower_bound": 0.08186043984649195,
+    "user_pass_rate_lower_bound": 0.17,
+    "unknown_user_fraction": 0.464
+  },
+  "test": {
+    "scenario_count": 500,
+    "fully_covered_paired_scenarios": 4,
+    "methods": {
+      "uniform": {
+        "unknown_users": 0,
+        "total_users": 2500,
+        "pass_rate_bounds_all_users": [
+          0.062,
+          0.062
+        ],
+        "mean_total_bit_se_all_scenarios": 3.6120559977694082,
+        "mean_total_semantic_se_paired": 0.0505333836058608,
+        "pass_rate_paired": 0.2,
+        "all_users_pass_rate_paired": 0.0,
+        "mean_total_s_se_lower_bound_all_scenarios": 0.015886759556623577,
+        "decision_time_median_ms": 0.004900000931229442,
+        "decision_time_p95_ms": 0.006105002103140573
+      },
+      "gain_proportional": {
+        "unknown_users": 20,
+        "total_users": 2500,
+        "pass_rate_bounds_all_users": [
+          0.7268,
+          0.7348
+        ],
+        "mean_total_bit_se_all_scenarios": 6.375716395243104,
+        "mean_total_semantic_se_paired": 0.3367872923443089,
+        "pass_rate_paired": 0.7,
+        "all_users_pass_rate_paired": 0.0,
+        "mean_total_s_se_lower_bound_all_scenarios": 0.3027635513694704,
+        "decision_time_median_ms": 0.0045000051613897085,
+        "decision_time_p95_ms": 0.005199995939619839
+      },
+      "semantic_greedy": {
+        "unknown_users": 20,
+        "total_users": 2500,
+        "pass_rate_bounds_all_users": [
+          0.7696,
+          0.7776
+        ],
+        "mean_total_bit_se_all_scenarios": 6.2489357085083865,
+        "mean_total_semantic_se_paired": 0.3793622917753084,
+        "pass_rate_paired": 0.8,
+        "all_users_pass_rate_paired": 0.25,
+        "mean_total_s_se_lower_bound_all_scenarios": 0.334855982698762,
+        "decision_time_median_ms": 7.569000001240056,
+        "decision_time_p95_ms": 8.215190003102178
+      },
+      "semantic_td3": {
+        "unknown_users": 1241,
+        "total_users": 2500,
+        "pass_rate_bounds_all_users": [
+          0.1712,
+          0.6676
+        ],
+        "mean_total_bit_se_all_scenarios": 2.196039722555907,
+        "mean_total_semantic_se_paired": 0.0825446928992418,
+        "pass_rate_paired": 0.2,
+        "all_users_pass_rate_paired": 0.0,
+        "mean_total_s_se_lower_bound_all_scenarios": 0.08215480444920212,
+        "decision_time_median_ms": 0.5696500011254102,
+        "decision_time_p95_ms": 0.7315049966564402
+      }
+    }
+  }
+}

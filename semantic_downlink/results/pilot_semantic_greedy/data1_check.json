@@ -1,0 +1,158 @@
+{
+  "uniform": [
+    {
+      "user": 1,
+      "sinr_db": 0.13187648461884482,
+      "bit_se": 1.0220704876500415,
+      "max_similarity": 0.8920278301688656,
+      "selected_symbols_per_word": null,
+      "selected_similarity": null,
+      "similarity_pass": false,
+      "semantic_normalized_se": 0.0
+    },
+    {
+      "user": 2,
+      "sinr_db": -3.025852576368155,
+      "bit_se": 0.5832423995059628,
+      "max_similarity": 0.6242213083625782,
+      "selected_symbols_per_word": null,
+      "selected_similarity": null,
+      "similarity_pass": false,
+      "semantic_normalized_se": 0.0
+    },
+    {
+      "user": 3,
+      "sinr_db": -4.81326312737763,
+      "bit_se": 0.411557933767557,
+      "max_similarity": 0.5139571919427673,
+      "selected_symbols_per_word": null,
+      "selected_similarity": null,
+      "similarity_pass": false,
+      "semantic_normalized_se": 0.0
+    },
+    {
+      "user": 4,
+      "sinr_db": -5.8801527158595865,
+      "bit_se": 0.3313806898934406,
+      "max_similarity": 0.4798798527038239,
+      "selected_symbols_per_word": null,
+      "selected_similarity": null,
+      "similarity_pass": false,
+      "semantic_normalized_se": 0.0
+    },
+    {
+      "user": 5,
+      "sinr_db": -4.104373717451904,
+      "bit_se": 0.47368670165854887,
+      "max_similarity": 0.5468602939044699,
+      "selected_symbols_per_word": null,
+      "selected_similarity": null,
+      "similarity_pass": false,
+      "semantic_normalized_se": 0.0
+    }
+  ],
+  "gain_proportional": [
+    {
+      "user": 1,
+      "sinr_db": 2.420481433721799,
+      "bit_se": 1.4573398715118988,
+      "max_similarity": 0.9602711611757863,
+      "selected_symbols_per_word": 11,
+      "selected_similarity": 0.9028110476395993,
+      "similarity_pass": true,
+      "semantic_normalized_se": 0.08207373160359993
+    },
+    {
+      "user": 2,
+      "sinr_db": -7.143824380091312,
+      "bit_se": 0.2546264255722906,
+      "max_similarity": 0.4596442499516239,
+      "selected_symbols_per_word": null,
+      "selected_similarity": null,
+      "similarity_pass": false,
+      "semantic_normalized_se": 0.0
+    },
+    {
+      "user": 3,
+      "sinr_db": 1.3766319135356953,
+      "bit_se": 1.2466979814811925,
+      "max_similarity": 0.9401722376802986,
+      "selected_symbols_per_word": 14,
+      "selected_similarity": 0.9057467558590225,
+      "similarity_pass": true,
+      "semantic_normalized_se": 0.06469619684707303
+    },
+    {
+      "user": 4,
+      "sinr_db": 0.4845768967029921,
+      "bit_se": 1.0827304459016096,
+      "max_similarity": 0.9077326977679425,
+      "selected_symbols_per_word": 20,
+      "selected_similarity": 0.9077326977679425,
+      "similarity_pass": true,
+      "semantic_normalized_se": 0.04538663488839713
+    },
+    {
+      "user": 5,
+      "sinr_db": 0.43478995242779694,
+      "bit_se": 1.0740237795246472,
+      "max_similarity": 0.9055158096067287,
+      "selected_symbols_per_word": 20,
+      "selected_similarity": 0.9055158096067287,
+      "similarity_pass": true,
+      "semantic_normalized_se": 0.045275790480336434
+    }
+  ],
+  "semantic_greedy": [
+    {
+      "user": 1,
+      "sinr_db": 3.219026555840197,
+      "bit_se": 1.6315557540646455,
+      "max_similarity": 0.9693178026000459,
+      "selected_symbols_per_word": 10,
+      "selected_similarity": 0.9058399774375635,
+      "similarity_pass": true,
+      "semantic_normalized_se": 0.09058399774375635
+    },
+    {
+      "user": 2,
+      "sinr_db": -9.423414380824068,
+      "bit_se": 0.15600565322033283,
+      "max_similarity": 0.43798067785290046,
+      "selected_symbols_per_word": null,
+      "selected_similarity": null,
+      "similarity_pass": false,
+      "semantic_normalized_se": 0.0
+    },
+    {
+      "user": 3,
+      "sinr_db": 1.2681289206310487,
+      "bit_se": 1.2259533159990346,
+      "max_similarity": 0.9374385633656822,
+      "selected_symbols_per_word": 14,
+      "selected_similarity": 0.9000617914571604,
+      "similarity_pass": true,
+      "semantic_normalized_se": 0.06429012796122574
+    },
+    {
+      "user": 4,
+      "sinr_db": 0.33598731085895184,
+      "bit_se": 1.0568853637820745,
+      "max_similarity": 0.901116374984272,
+      "selected_symbols_per_word": 20,
+      "selected_similarity": 0.901116374984272,
+      "similarity_pass": true,
+      "semantic_normalized_se": 0.0450558187492136
+    },
+    {
+      "user": 5,
+      "sinr_db": 0.6357128701215451,
+      "bit_se": 1.109450184696843,
+      "max_similarity": 0.914462404824337,
+      "selected_symbols_per_word": 18,
+      "selected_similarity": 0.9019512500145249,
+      "similarity_pass": true,
+      "semantic_normalized_se": 0.05010840277858472
+    }
+  ]
+}

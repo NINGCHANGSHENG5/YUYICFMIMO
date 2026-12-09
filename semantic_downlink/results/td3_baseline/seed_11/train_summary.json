@@ -1,0 +1,100 @@
+{
+  "configuration": {
+    "seed": 11,
+    "steps": 24000,
+    "warmup": 1500,
+    "batch_size": 128,
+    "episode_steps": 3,
+    "hidden_size": 128,
+    "threads": 1,
+    "eval_every": 4000,
+    "train_scenarios": 2000,
+    "validation_scenarios": 200,
+    "test_scenarios": 500
+  },
+  "model": {
+    "state_size": 231,
+    "action_size": 75,
+    "action_limit": 5.0
+  },
+  "split_seed_starts": {
+    "train": 10001,
+    "validation": 20001,
+    "test": 30001
+  },
+  "min_similarity": 0.9,
+  "ap_power_w": 0.2,
+  "training_seconds": 111.88126599999669,
+  "best_validation_step": 24000,
+  "best_validation": {
+    "mean_total_s_se_lower_bound": 0.03501579649484328,
+    "user_pass_rate_lower_bound": 0.101,
+    "unknown_user_fraction": 0.309
+  },
+  "test": {
+    "scenario_count": 500,
+    "fully_covered_paired_scenarios": 64,
+    "methods": {
+      "uniform": {
+        "unknown_users": 0,
+        "total_users": 2500,
+        "pass_rate_bounds_all_users": [
+          0.062,
+          0.062
+        ],
+        "mean_total_bit_se_all_scenarios": 3.6120559977694082,
+        "mean_total_semantic_se_paired": 0.02201515629376928,
+        "pass_rate_paired": 0.0875,
+        "all_users_pass_rate_paired": 0.0,
+        "mean_total_s_se_lower_bound_all_scenarios": 0.015886759556623577,
+        "decision_time_median_ms": 0.004999994416721165,
+        "decision_time_p95_ms": 0.006305003626039247
+      },
+      "gain_proportional": {
+        "unknown_users": 20,
+        "total_users": 2500,
+        "pass_rate_bounds_all_users": [
+          0.7268,
+          0.7348
+        ],
+        "mean_total_bit_se_all_scenarios": 6.375716395243104,
+        "mean_total_semantic_se_paired": 0.31273230717780187,
+        "pass_rate_paired": 0.734375,
+        "all_users_pass_rate_paired": 0.1875,
+        "mean_total_s_se_lower_bound_all_scenarios": 0.3027635513694704,
+        "decision_time_median_ms": 0.00449999060947448,
+        "decision_time_p95_ms": 0.0052000104915350676
+      },
+      "semantic_greedy": {
+        "unknown_users": 20,
+        "total_users": 2500,
+        "pass_rate_bounds_all_users": [
+          0.7696,
+          0.7776
+        ],
+        "mean_total_bit_se_all_scenarios": 6.2489357085083865,
+        "mean_total_semantic_se_paired": 0.34257471778578596,
+        "pass_rate_paired": 0.76875,
+        "all_users_pass_rate_paired": 0.203125,
+        "mean_total_s_se_lower_bound_all_scenarios": 0.334855982698762,
+        "decision_time_median_ms": 7.571400004962925,
+        "decision_time_p95_ms": 8.504139995784499
+      },
+      "semantic_td3": {
+        "unknown_users": 821,
+        "total_users": 2500,
+        "pass_rate_bounds_all_users": [
+          0.102,
+          0.4304
+        ],
+        "mean_total_bit_se_all_scenarios": 2.1009032295830585,
+        "mean_total_semantic_se_paired": 0.031608308263864154,
+        "pass_rate_paired": 0.1,
+        "all_users_pass_rate_paired": 0.0,
+        "mean_total_s_se_lower_bound_all_scenarios": 0.03387431067322373,
+        "decision_time_median_ms": 0.5691500045941211,
+        "decision_time_p95_ms": 0.733610011957353
+      }
+    }
+  }
+}

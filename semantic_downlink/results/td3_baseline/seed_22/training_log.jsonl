@@ -1,0 +1,6 @@
+{"step": 4000, "updates": 2500, "mean_total_s_se_lower_bound": 0.015138497127948774, "user_pass_rate_lower_bound": 0.053, "unknown_user_fraction": 0.21, "critic_loss_mean": 0.0008457469372835476, "elapsed_s": 12.24}
+{"step": 8000, "updates": 6500, "mean_total_s_se_lower_bound": 0.027751183620426775, "user_pass_rate_lower_bound": 0.089, "unknown_user_fraction": 0.296, "critic_loss_mean": 0.0003050074051425327, "elapsed_s": 32.33}
+{"step": 12000, "updates": 10500, "mean_total_s_se_lower_bound": 0.013749797578173984, "user_pass_rate_lower_bound": 0.05, "unknown_user_fraction": 0.192, "critic_loss_mean": 0.00028372889584716177, "elapsed_s": 52.55}
+{"step": 16000, "updates": 14500, "mean_total_s_se_lower_bound": 0.05536396876223429, "user_pass_rate_lower_bound": 0.139, "unknown_user_fraction": 0.306, "critic_loss_mean": 0.00027361929893595516, "elapsed_s": 72.78}
+{"step": 20000, "updates": 18500, "mean_total_s_se_lower_bound": 0.03932223849368041, "user_pass_rate_lower_bound": 0.115, "unknown_user_fraction": 0.277, "critic_loss_mean": 0.0003249485223896045, "elapsed_s": 92.59}
+{"step": 24000, "updates": 22500, "mean_total_s_se_lower_bound": 0.08186043984649195, "user_pass_rate_lower_bound": 0.17, "unknown_user_fraction": 0.464, "critic_loss_mean": 0.00032558746182985486, "elapsed_s": 112.78}
